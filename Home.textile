@@ -11,6 +11,8 @@ Welcome to the a2b wiki!
 *Trip*
 # Trip origin.
 # Trip destiny. 
-# Cities in between. 
+# Cities in between.
+# Starting date.
+# End date.
 
 
