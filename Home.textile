@@ -8,7 +8,7 @@ Welcome to the a2b wiki!
 
 7/19/2018
 -Added trip.
-*Trip*
+*Trip Structure*
 # Trip origin.
 # Trip destiny. 
 # Cities in between. 
