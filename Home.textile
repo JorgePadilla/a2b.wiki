@@ -7,8 +7,10 @@ Welcome to the a2b wiki!
 -Added basic Sign in to the project. 
 
 7/19/2018
+
 -Added trip.
-*Trip Structure*
+Trip Structure
+
 # Trip origin.
 # Trip destiny. 
 # Cities in between. 
