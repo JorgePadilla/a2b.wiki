@@ -17,4 +17,6 @@ Trip Structure
 # Starting Date.
 # End Date.
 
+7/21/2018
+Search by Origin.
 
