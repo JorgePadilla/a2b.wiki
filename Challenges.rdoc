@@ -9,5 +9,5 @@ List of Challenges
 
 4. Domain
 
-5. Other tootls
+5. Other tools
  https://education.github.com/pack
