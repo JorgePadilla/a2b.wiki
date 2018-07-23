@@ -1,17 +1,17 @@
 List of Challenges
 
-1. Payment processor 
+1. Payment processor ($274* one time payment)
   http://www.richiesalvador.com/setting-up-stripe-for-shopify-non-us/
 
   SS4 submitted and all the require documentation.
   Waiting for an answer from DELAWAREINC. 
 
-2. Marketing strategy
-   Facebook, need to review market segmentation and budget.
-   Google Adware
+2. Marketing strategy ($100 montly)
+  Facebook, need to review market segmentation.
+  Google Adwords. 
 3. Host 
-
+  Digital Ocean. 
 4. Domain
 
-5. Other tools
+5. Other tools ()
  https://education.github.com/pack
