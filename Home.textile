@@ -1,5 +1,7 @@
 Welcome to the a2b wiki!
 
+A2B is a service that connects drivers with people who wants to travel. 
+
 7/16/2018
 -Added PWA structure
 
