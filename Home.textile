@@ -25,3 +25,6 @@ Search by Origin.
 7/30/2018
 modify class trip so that controllers are simpler and cleaner.
 <img src="https://image.ibb.co/nxy6ET/a2b.jpg" alt="a2b" border="0">
+
+7/31/2018
+Filter by Date
