@@ -31,3 +31,6 @@ Filter by date
 
 8/6/2018
 Integration with stripe.
+
+8/8/2018
+Added gravatar to users. 
