@@ -28,3 +28,6 @@ modify class trip so that controllers are simpler and cleaner.
 
 7/31/2018
 Filter by date
+
+8/6/2018
+Integration with stripe.
