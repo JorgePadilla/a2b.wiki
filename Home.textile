@@ -34,3 +34,6 @@ Integration with stripe.
 
 8/8/2018
 Added gravatar to users. 
+
+11/21/2018
+Patch vulnerabilities.
