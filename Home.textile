@@ -37,3 +37,12 @@ Added gravatar to users.
 
 11/21/2018
 Patch vulnerabilities.
+
+11/25/2018
+Modify parameters for productions.
+
+11/26/2018
+Add Send Grid to send emails.
+
+11/28/2018
+Add button for adding trips. 
