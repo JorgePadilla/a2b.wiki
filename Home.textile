@@ -46,3 +46,6 @@ Add Send Grid to send emails.
 
 11/28/2018
 Add button for adding trips. 
+
+12/16/2018
+Added validation Max 3 seat->Cost.
