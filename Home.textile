@@ -49,3 +49,7 @@ Add button for adding trips.
 
 12/16/2018
 Added validation Max 3 seat->Cost.
+
+12/18/208
+Added Table Distance.
+
